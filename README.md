@@ -66,3 +66,4 @@ Lower the voice count per instrument and unload unused layers, or disable stream
 Stormdrum 3 and East West are trademarks of East West Sounds, Inc. This page describes the Windows build for reference; all instrument content and licensing remain with the vendor.
 
 <!-- m:de8b9173c4 -->
+
